@@ -26,3 +26,4 @@ logger.error('An error happened here')
     * This handler will be used for production
   * Anything INFO or above (everything except for DEBUG) gets logged to the console where the Django server is running
     * This handlers will be removed for production
+    * If you want to add DEBUG statements and you want to see them in the console, you can lower the level of the console handler in settings.py
