@@ -21,7 +21,11 @@ Warning: This requires a technical proficiency with the Windows command line.
   * `npm install -g`
 * Docker Community Edition
   * First, install Docker's [dependencies](https://docs.docker.com/docker-for-windows/install/#what-to-know-before-you-install)
+    * Basically you need to enable Hyper-V and Virtualization in the BIOS.
+    * Then configure Docker to use your C:\ drive as a shared drive
   * Then, download and install Docker from [here](https://store.docker.com/editions/community/docker-ce-desktop-windows)
+* Compile the js bundle with webpack
+  * 
 * Build and then run our webservice!
   * `cd C:\InForm`
   * `docker-compose build`
