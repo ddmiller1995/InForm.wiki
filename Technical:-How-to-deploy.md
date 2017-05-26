@@ -25,7 +25,7 @@ Warning: This requires a technical proficiency with the Windows command line.
     * Then configure Docker to use your C:\ drive as a shared drive
   * Then, download and install Docker from [here](https://store.docker.com/editions/community/docker-ce-desktop-windows)
 * Compile the js bundle with webpack
-  * 
+  * `npm run compile`
 * Build and then run our webservice!
   * `cd C:\InForm`
   * `docker-compose build`
