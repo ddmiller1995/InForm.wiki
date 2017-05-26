@@ -7,6 +7,10 @@ Warning: This requires a technical proficiency with the Windows command line.
 ## Installing our web server
 
 * Windows 10 Pro or later (Windows 10 Home will not suffice)
+* Install Git [here](https://git-scm.com/downloads).
+  * Clone our git repository into the C:\ drive
+  * `cd C:\`
+  * `git clone https://github.com/ddmiller1995/InForm.git`
 * Install [Python 3.6 & pip](https://www.python.org/downloads/release/python-361/)
   * Install our project's Python dependencies globally
   * `cd C:\InForm\config`
@@ -18,8 +22,19 @@ Warning: This requires a technical proficiency with the Windows command line.
 * Docker Community Edition
   * First, install Docker's [dependencies](https://docs.docker.com/docker-for-windows/install/#what-to-know-before-you-install)
   * Then, download and install Docker from [here](https://store.docker.com/editions/community/docker-ce-desktop-windows)
+* Build and then run our webservice!
+  * `cd C:\InForm`
+  * `docker-compose build`
+  * `docker-compose up -d`
+  * Check it out at http://localhost (or the machine's IP)
 
 ## Configure the web server to auto restart on boot
+
+We configured our docker containers to always restart, even on a reboot. However, this feature doesn't quite work automatically. A call to `docker-compose restart` is required from the project root folder in order for our web service to work after a reboot. 
+
+To remedy this, we wrote a quick windows batch script that should be configured to run once on boot.
+
+The script waits for docker to finish starting, and then it restarts our docker containers so they become usable.
 
 1. Open up the run window (Window key + R)
 1. Type "shell:startup" and press enter. Your file explorer should show up with a path like (C:\Users\luisn\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup)
