@@ -1,11 +1,20 @@
-#Deployment
+# Deployment
+
+This wiki page outlines how to deploy and configure our web service to a brand new web server, if ever the need arises.
+
+Warning: This requires a technical proficiency with the Windows command line.
 
 ## Installing our web server
 
 * Windows 10 Pro or later (Windows 10 Home will not suffice)
-* Python 3.6
-* Node & NPM
-  * Install Webpack globally with the version in our package.json
+* Install [Python 3.6 & pip](https://www.python.org/downloads/release/python-361/)
+  * Install our project's Python dependencies globally
+  * `cd C:\InForm\config`
+  * `pip install -r requirements.txt`
+* Install node & npm [here](https://nodejs.org/dist/v6.10.3/node-v6.10.3-x64.msi)
+  * Install node dependencies globally with the versions in our package.json
+  * `cd C:\InForm\src`
+  * `npm install -g`
 * Docker Community Edition
   * First, install Docker's [dependencies](https://docs.docker.com/docker-for-windows/install/#what-to-know-before-you-install)
   * Then, download and install Docker from [here](https://store.docker.com/editions/community/docker-ce-desktop-windows)
