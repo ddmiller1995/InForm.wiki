@@ -43,8 +43,8 @@ This tutorial will guide you through the general user flow for *InForm*.
 
 * [Import/Export](#import-and-export)
 
-### Server Restart (in case of system shutdown)
-* [Restarting the server](#restarting-the-server)
+### Server
+* [Creating a backup](#creating-a-backup)
 
 ### Reading the front page
 ![homepage](https://github.com/ddmiller1995/InForm/blob/dev/docs/screenshots/homepage.png)
@@ -147,6 +147,6 @@ Importing a new CSV file will overwrite all the youth visit data in the sytem. W
 
 This tool only exists on the server, and can only be accessed on the monitor attached to the server box. Once on the server, you should see an `InForm Database Backup Tool`. Clicking this will open the popup you see below:
 
-![restart interface](https://github.com/ddmiller1995/InForm/blob/dev/docs/screenshots/restart-gui.png)
+![backup interface](https://github.com/ddmiller1995/InForm/blob/dev/docs/screenshots/restart-gui.png)
 
 `Restart` will reboot *InForm* should it ever go down. We expect our tool to be back up and running in just a few minutes. `Download backup file` will export all of your data and prompt you to name the file and save it. As the name suggests, this should be used to create an entire backup of the system database. `Restore from a backup file` will prompt you the for the correct file. The backup file used here **must** be in the same format received when you download the backup file. You should never be restoring the system database with a file that was not directly downlaoded from this same popup.
