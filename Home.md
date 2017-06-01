@@ -133,15 +133,12 @@ Use this page to modify the columns visible on the homepage. All available data 
 
 The ordering starts at 0, so given the example ordering in the screenshot above, `Youth Name` will be the first column shown in the homepage youth tracker.
 
-### Import and Export
+### Backup and Export
 ![admin import and export](https://github.com/ddmiller1995/InForm/blob/dev/docs/screenshots/import-export.png)
 
-Near the bottom of the admin page, you should see options to both import and export your data. These functions are not intended to create or import full data backups and should only be used when importing a set of youth and youth visits (theoretically, this would only be necessary once, transfering current residents into the database after the system is deployed). 
+Near the bottom of the admin page, you should see the option to export your data. 
 
-`Export data` will download a CSV file with all current resident data. The format of this file will be the same one we expect on import. You can downlaod the template for the import format by clicking on `Download import template`. Once you have your data in the format specified, click `Choose file` to import your data into the system.
-
-**NOTICE**:
-Importing a new CSV file will overwrite all the youth visit data in the sytem. We recommend that this is only done for the initial onboard i.e. loading current resident data into the system when it's first deployed. If for reason you need to import a new set of youth visits, consider first backing up your data with the tool described in [this section](#restarting-the-server).
+`Export data` will download a CSV file with all current resident data. This file will not contain any form data. This file is not intended as a backup. It is intended to allow data about residents to be entered into other digital systems easily. 
 
 ### Creating a Backup
 
@@ -149,4 +146,4 @@ This tool only exists on the server, and can only be accessed on the monitor att
 
 ![backup interface](https://github.com/ddmiller1995/InForm/blob/dev/docs/screenshots/restart-gui.png)
 
-`Restart` will reboot *InForm* should it ever go down. We expect our tool to be back up and running in just a few minutes. `Download backup file` will export all of your data and prompt you to name the file and save it. As the name suggests, this should be used to create an entire backup of the system database. `Restore from a backup file` will prompt you the for the correct file. The backup file used here **must** be in the same format received when you download the backup file. You should never be restoring the system database with a file that was not directly downlaoded from this same popup.
+`Restart` will reboot *InForm* should it ever go down. We expect our tool to be back up and running in just a few minutes. If restart fails, we recommend restarting the server box. This should solve the problem. `Download backup file` will export all of your data and prompt you to name the file and save it. As the name suggests, this should be used to create an entire backup of the system database. `Restore from a backup file` will prompt you the for the correct file. The backup file used here **must** be in the same format received when you download the backup file. You should never be restoring the system database with a file that was not directly downloaded from this same popup. Please do not make manual changes to the backup file, as we cannot guarantee the integrity of these changes. 
