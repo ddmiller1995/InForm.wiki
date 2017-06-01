@@ -135,7 +135,7 @@ The ordering starts at 0, so given the example ordering in the screenshot above,
 
 ### Backup and Export
 Near the bottom of the admin page, you should see the option to export your data. 
-![admin import and export](https://github.com/ddmiller1995/InForm/blob/dev/docs/screenshots/import-export.png)
+![admin import and export](https://github.com/ddmiller1995/InForm/blob/master/docs/screenshots/import-export.png)
 
 `Export data` will download a CSV file with all current resident data. This file will not contain any form data. This file is not intended as a backup. It is intended to allow data about residents to be entered into other digital systems easily. 
 
