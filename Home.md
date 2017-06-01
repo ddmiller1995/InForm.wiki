@@ -41,7 +41,7 @@ This tutorial will guide you through the general user flow for *InForm*.
 
 * [Changing columns on the homepage youth tracker](#changing-columns)
 
-* [Import/Export](#import-and-export)
+* [Export](#export)
 
 ### Server
 * [Creating a backup](#creating-a-backup)
@@ -133,7 +133,7 @@ Use this page to modify the columns visible on the homepage. All available data 
 
 The ordering starts at 0, so given the example ordering in the screenshot above, `Youth Name` will be the first column shown in the homepage youth tracker.
 
-### Backup and Export
+### Export
 Near the bottom of the admin page, you should see the option to export your data. 
 ![admin import and export](https://github.com/ddmiller1995/InForm/blob/master/docs/screenshots/import-export.png)
 
